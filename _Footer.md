@@ -1,0 +1,1 @@
+Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. You must offer [gfranzini](https://github.com/gfranzini) any modifications you make. [gfranzini](https://github.com/gfranzini) will provide credit for all accepted changes.
