@@ -4,3 +4,5 @@ These files will be uploaded and updated as the project progresses.
 
 ## Schema
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework, and the [CTS architecture](http://www.homermultitext.org/hmt-doc/cite/cts-urn-overview.html).  
+
+## To do
