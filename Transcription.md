@@ -16,6 +16,7 @@ The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/e
 
 ## To do
 - [ ] Encode personal names as <persName>
+- [ ] Encode NT, US AND UT ligatures in Unicode (when available)
 
 ## Scholia
 The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia)
