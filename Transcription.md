@@ -16,11 +16,11 @@ The _Transcription_ subfolder of this Git repository also contains the reference
 ## Schema
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework, and the [CTS architecture](http://www.homermultitext.org/hmt-doc/cite/cts-urn-overview.html).  
 
+## Scholia
+The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia).
+
 ## To do
 - [ ] Encode personal names
 - [ ] Encode NT, US and UT ligatures in Unicode (when available)
 - [ ] Insert long s and carolingian g in the introductory folia
-
-## Scholia
-The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia)
   
