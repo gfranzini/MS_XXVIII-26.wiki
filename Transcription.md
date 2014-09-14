@@ -23,6 +23,6 @@ The manuscript contains marginal annotations, also known as _scholia_, which are
 
 ## To do
 - [ ] Encode personal names
-- [ ] Encode NT, US and UT ligatures in Unicode (when available)
+- [ ] Encode NT, US, UR and UT ligatures in Unicode (when available)
 - [ ] Insert long s and carolingian g in the introductory folia
   
