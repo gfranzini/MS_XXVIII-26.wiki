@@ -16,7 +16,7 @@ These files will be uploaded and updated as the project progresses.
 The _Transcription_ subfolder of this Git repository also contains the reference text used to create a basic commentary, volume 40 of the _Corpus Scriptorum Ecclesiasticorum Latinorum (CSEL)_. The XML version of CSEL [**CSEL40_1.xml** and **CSEL40_2.xml**] was produced by the _[Open Greek and Latin](https://github.com/OpenGreekAndLatin/csel-dev)_ project, for which I worked in 2013-2014 as a Research Associate, Project Manager and Executive.
 
 ## Schema
-The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework, and the [CTS architecture](http://www.homermultitext.org/hmt-doc/cite/cts-urn-overview.html).  
+The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework.  
 
 ## Scholia
 The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia).
@@ -25,4 +25,5 @@ The manuscript contains marginal annotations, also known as _scholia_, which are
 - [ ] Encode personal names
 - [ ] Encode NT, US, UR and UT ligatures in Unicode (when available)
 - [ ] Insert long s and carolingian g in the introductory folia
+- [ ] f. 40v, scholion 3: encode -ur abbreviation
   
