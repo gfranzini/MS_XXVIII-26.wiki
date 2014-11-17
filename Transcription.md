@@ -25,4 +25,5 @@ The manuscript contains marginal annotations, also known as _scholia_, which are
 - [ ] Insert long s and carolingian g in the introductory folia
 - [ ] f. 40v, scholion 3: encode _-ur_ abbreviation
 - [ ] f. 41r, scholion 3: encode _per-_ abbreviation
-  
+- [ ] Review comments
+- [ ] Transcribe damaged folia
