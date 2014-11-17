@@ -22,8 +22,6 @@ The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/e
 The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia).
 
 ## To do
-- [ ] Encode personal names
-- [ ] Encode NT, US, UR and UT ligatures in Unicode (when available)
 - [ ] Insert long s and carolingian g in the introductory folia
 - [ ] f. 40v, scholion 3: encode _-ur_ abbreviation
 - [ ] f. 41r, scholion 3: encode _per-_ abbreviation
