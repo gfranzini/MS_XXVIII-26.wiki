@@ -2,7 +2,7 @@
 
 _De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however, preserves only books 11-16 along with a 9th century introduction. Once complete, the digital version of MS XXVIII(26) will consist of one XML file per book, one XML file for the introduction and one for the back, for a total of 8 files:
 
-1. Introductory pages: **Fol1v-6r.xml**
+1. Introductory pages: [Fol1v-6r.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol1v-6r.xml)
 2. Book 11: [Fol7r-43r.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol7r-43r.xml)
 3. Book 12: **Fol43v-76v.xml**
 4. Book 13: **Fol76v-109v.xml**
