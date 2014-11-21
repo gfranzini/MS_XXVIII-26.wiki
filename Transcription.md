@@ -13,7 +13,7 @@ _De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however
 
 These files will be uploaded and updated as the project progresses.
 
-The _Transcription_ subfolder of this Git repository also contains the reference text used to create a basic commentary, volume 40 of the _Corpus Scriptorum Ecclesiasticorum Latinorum (CSEL)_. The XML version of CSEL [[CSEL40_1.xml](https://github.com/OpenGreekAndLatin/csel-dev/tree/master/CSEL40_1) and [CSEL40_2.xml](https://github.com/OpenGreekAndLatin/csel-dev/blob/master/CSEL40_2.xml)] was produced by the _Open Greek and Latin Project_, for which I worked in 2013-2014 as a Research Associate, Project Manager and Executive.
+The [Transcription](https://github.com/gfranzini/MS_XXVIII-26-/tree/master/Transcription) subfolder of this Git repository also contains the reference text used to create a basic commentary, volume 40 of the _Corpus Scriptorum Ecclesiasticorum Latinorum (CSEL)_. The XML version of CSEL [[CSEL40_1.xml](https://github.com/OpenGreekAndLatin/csel-dev/tree/master/CSEL40_1) and [CSEL40_2.xml](https://github.com/OpenGreekAndLatin/csel-dev/blob/master/CSEL40_2.xml)] was produced by the _Open Greek and Latin Project_, for which I worked in 2013-2014 as a Research Associate, Project Manager and Executive.
 
 ## Schema
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework.  
