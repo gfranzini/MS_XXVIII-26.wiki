@@ -21,7 +21,7 @@ While intially comparing the manuscript to a standard edition, I'm in the proces
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework.  
 
 ## Scholia
-The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. For more information about the scholia, please visit [https://sites.google.com/site/gretafranzini/scholia](https://sites.google.com/site/gretafranzini/scholia).
+The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. Where illegible, a `<!--comment-->` is used as a placeholder for future reference.
 
 ## To do
 - [ ] Insert long s and carolingian g in the introductory folia
