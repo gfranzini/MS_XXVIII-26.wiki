@@ -4,7 +4,7 @@ _De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however
 
 1. Introductory pages: [Fol_01v-6r.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_01v-06r.xml)
 2. Book 11: [Fol_07r-43r.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_07r-43r.xml)
-3. Book 12: [Fol_43v-76v.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_43v-76v.xml) - **transcription in progress**
+3. Book 12: [Fol_43v-76v.xml](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_43v-76v.xml) (badly damaged) - **transcription in progress**
 4. Book 13: Fol_76v-109v.xml
 5. Book 14: Fol_109v-148v.xml
 6. Book 15: Fol_148v-197r.xml
