@@ -7,7 +7,7 @@ _De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however
 * Book 11: [folia 7r-43r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_07r-43r.xml)
 
 * Book 12: [folia 43v-76v](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_43v-76v.xml) (badly damaged) - **transcription in progress**
-  * Damaged (untranscribed) folia: 
+  * Damaged (untranscribed) folia: 53r-55v; 62v-68v; 69v-71v.
 
 * Book 13: folia 76v-109v
 
