@@ -2,16 +2,16 @@
 
 _De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however, preserves only books 11-16 along with a 9th century introduction and back matter. Once complete, the digital version of MS XXVIII(26) will consist of one XML file per book, one XML file for the introduction and one for the back, for a total of eight files:
 
-* Introductory pages: [folia 01v-6r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_01v-06r.xml)
-* Book 11: [folia 7r-43r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_07r-43r.xml)
+* **Capitula**: [folia 01v-6r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_01v-06r.xml)
+* **Book 11**: [folia 7r-43r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_07r-43r.xml)
   * Damaged (untranscribed) folia: 
-* Book 12: [folia 43v-76v](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_43v-76v.xml) (badly damaged) - **transcription in progress**
+* **Book 12**: [folia 43v-76v](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_43v-76v.xml) (badly damaged) - **TRANSCRIPTION IN PROGRESS**
   * Damaged (untranscribed) folia: 53r-55v; 62v-68v; 69v-71v.
-* Book 13: folia 76v-109v
-* Book 14: folia 109v-148v
-* Book 15: folia 148v-197r
-* Book 16: folia 197r-253v
-* Back: folia 254v-255r
+* **Book 13**: folia 76v-109v
+* **Book 14**: folia 109v-148v
+* **Book 15**: folia 148v-197r
+* **Book 16**: folia 197r-253v
+* **Back**: folia 254v-255r
 
 These files will be uploaded and updated as the project progresses.
 
