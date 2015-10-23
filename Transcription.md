@@ -25,7 +25,7 @@ The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/e
 ## Scholia
 The manuscript contains marginal annotations, also known as _scholia_, which are often difficult to read due to the damage to the text. Where illegible, a `<!--comment-->` is used as a placeholder for future reference. The same approach applies to damaged pages.
 
-## To do
+## To-do
 The following is a list of reminders and items I have yet to implement. 
 
 - [ ] Insert long s and carolingian g in the introductory folia
