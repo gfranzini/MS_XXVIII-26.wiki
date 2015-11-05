@@ -1,6 +1,6 @@
 ## About
 
-_De Civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however, preserves only books 11-16 (510 pages, roughly) along with a 9th century introduction and back matter. Once complete, the digital version of MS XXVIII(26) will consist of one XML file per book, one XML file for the introduction and one for the back, for a total of eight files:
+_De civitate Dei_ is traditionally made up of 22 volumes. MS XXVIII(26), however, preserves only books 11-16 (254 pages) along with a 9th century introduction and back matter. Once complete, the digital version of MS XXVIII(26) will consist of two different files (XML and .txt) per book, and two files for the front and back matter:
 
 * **Capitula**: [folia 01v-6r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_01v-06r.xml)
 * **Book 11**: [folia 7r-43r](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/Transcription/Fol_07r-43r.xml)
