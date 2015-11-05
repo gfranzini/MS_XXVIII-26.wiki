@@ -9,4 +9,7 @@
 
 ## Visualisation
 
+- [ ] Wrap text according to browser window size
+- [ ] Supplied/missing text --> different colour?
+
 
