@@ -17,7 +17,10 @@ These files will be uploaded and updated as the project progresses.
 
 The [Transcription](https://github.com/gfranzini/MS_XXVIII-26-/tree/master/Transcription) subfolder of this GitHub repository also contains the reference text used to create a basic critical apparatus, volume 40 of the _Corpus Scriptorum Ecclesiasticorum Latinorum (CSEL)_. The XML version of CSEL [[CSEL40_1.xml](https://github.com/OpenGreekAndLatin/csel-dev/tree/master/CSEL40_1) and [CSEL40_2.xml](https://github.com/OpenGreekAndLatin/csel-dev/blob/master/CSEL40_2.xml)] was produced by the _Open Greek and Latin Project_, for which I worked in the years 2013-2014. These texts still contain many OCR errors.
 
-While intially comparing the manuscript to a standard edition, I'm in the process of collecting transcriptions and images of a handful of 5th-8th century witnesses with a view to further enhacing the edition.
+While initially comparing the manuscript to a standard edition, I'm in the process of collecting transcriptions and images of a handful of 5th-8th century witnesses with a view to further enhancing the edition.
+
+The layout of the text in the .TXT follows the structure needed by the visualisation tool TRAViz in order to display variant readings. It also allows to more easily identify folio divisions in the transcription.
+Editorial changes, both ancient and current (such as `<add>`), are removed from the .TXT in order to show the "first" text, as it were. Similarly, text in `<del>` tags is kept in order to preserve the original reading.
 
 ## Schema
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework.  
