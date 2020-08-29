@@ -8,12 +8,12 @@ The manuscript contains marginal annotations also known as _scholia_. Where thes
 
 ## Progress
 
-* **Capitula**: folia 01v-6r. XML complete; TXT complete. https://progress-bar.dev/<thepercentage>?title=<title>
+* **Capitula**: folia 01v-6r. XML ![100%](https://progress-bar.dev/100); TXT ![100%](https://progress-bar.dev/100)
 * **Book 11**: folia 7r-43r. XML complete; TXT in progress.
   * Damaged (not transcribed) folia: 8v; 21v-22v.
 * **Book 12**: folia 43v-76v. XML in progress.
   * Damaged (not transcribed) folia: 53r-55v; 62v-68v; 69v-71v.
-* **Book 13**: folia 76v-109v. ![50%](https://progress-bar.dev/50)
+* **Book 13**: folia 76v-109v. 
 * **Book 14**: folia 109v-148v.
 * **Book 15**: folia 148v-197r. 
 * **Book 16**: folia 197r-253v.
