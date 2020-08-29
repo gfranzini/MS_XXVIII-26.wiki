@@ -5,23 +5,23 @@ Below is a list of portals and catalogues thus far consulted.
 ## Digital
 
 * [Biblioteca Apostolica Vaticana: Digitised Manuscripts](http://www.mss.vatlib.it/guii/console?service=scan)
-* Biblioteca Medicea Laurenziana
-* Bibliothèque nationale de France (BnF)
-* British Library: Digitised Manuscripts
-* CICweb.be
-* Codices Electronici Ecclesiae Coloniensis (CEEC)
-* e-codices
-* e-rara
-* Europeana Regia
-* Halm, K., Laubmann, G. von, Meyer, W. (1894) Catalogus Codicum Latinorum Bibliothecae Regiae Monacensis.
-* Lawrence J. Schoenberg Manuscripts
-* Manoscritti Datati d'Italia (MDI)
-* Medieval Illuminated Manuscripts KB
-* Monastic Manuscript Project
-* Münchener DigitalisierungsZentrum (MDZ)
-* Trismegistos: Texts
-* University of Pennsylvania Books & Manuscripts
-* Wolfenbüttel Herzog-August-Bibliothek
+* [Biblioteca Medicea Laurenziana](http://teca.bmlonline.it/TecaRicerca/index_ENG.html)
+* [Bibliothèque nationale de France](http://archivesetmanuscrits.bnf.fr/) (BnF)
+* [British Library: Digitised Manuscripts](http://www.bl.uk/manuscripts/About.aspx)
+* [CICweb.be](ttp://www.cicweb.be/fr/index.php")
+* [Codices Electronici Ecclesiae Coloniensis] (CEEC)
+* [e-codices]
+* [e-rara]
+* [Europeana Regia]
+* [Halm, K., Laubmann, G. von, Meyer, W. (1894) _Catalogus Codicum Latinorum Bibliothecae Regiae Monacensis_.]
+* [Lawrence J. Schoenberg Manuscripts]
+* [Manoscritti Datati d'Italia] (MDI)
+* [Medieval Illuminated Manuscripts KB]
+* [Monastic Manuscript Project]
+* [Münchener DigitalisierungsZentrum] (MDZ)
+* [Trismegistos: Texts]
+* [University of Pennsylvania Books & Manuscripts]
+* [Wolfenbüttel Herzog-August-Bibliothek]
 
 ## Print
 
