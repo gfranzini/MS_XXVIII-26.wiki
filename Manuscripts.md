@@ -1,4 +1,4 @@
-_De civitate Dei_ survives in hundreds of manuscripts, which I'm (very slowly) gathering in a .csv file with information on date, repository, as well as URLs to digital catalogue records and digitised images (where available). This is not a definitive list but a work in progress.
+_De civitate Dei_ survives in hundreds of manuscripts, which I'm (very slowly) gathering in a [.csv file](https://github.com/gfranzini/MS_XXVIII-26-/blob/master/mss_dcd.csv) with information on date, repository, as well as URLs to digital catalogue records and digitised images (where available). This is not a definitive list but a work in progress.
 
 Below is a list of portals and catalogues thus far consulted.
 
