@@ -36,6 +36,6 @@ Below is a list of portals and catalogues thus far consulted.
 * [1470](http://bildsuche.digitale-sammlungen.de/index.html?c=viewer&amp;bandnummer=bsb00042654&amp;pimage=9&amp;v=2p&amp;nav=&amp;l=en). Johann and Wendelin von Speyer (Venezia).
 * [1473](http://daten.digitale-sammlungen.de/~db/0004/bsb00041050/image_1). Schöffer (Mainz).
 * [1479](http://digital.ub.uni-duesseldorf.de/ihd/content/titleinfo/2072332). Wenssler (Basel).
-* 1489. Amerbach (Basel).
-* 1528-1529. Froben (Basel).
-* 1596. Stoer (Genève).
+* [1489](http://diglib.hab.de/inkunabeln/223-9-theol-2f-1/start.htm). Amerbach (Basel).
+* [1528-1529](http://www.e-rara.ch/doi/10.3931/e-rara-5484). Froben (Basel).
+* [1596](http://www.e-rara.ch/gep_g/content/titleinfo/1752532). Stoer (Genève).
