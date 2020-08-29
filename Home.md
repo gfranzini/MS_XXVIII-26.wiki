@@ -1,6 +1,6 @@
-**UNDER CONSTRUCTION**
+# UNDER CONSTRUCTION
 
-Welcome!
+## Welcome!
 
 Here you'll find materials relating to my doctoral project (2011-2018) "Towards..." LINK TO THESIS. While I don’t have permission to publish the images of the manuscript online, my semi-diplomatic transcription is available to download and reuse from this GitHub repository.
  
