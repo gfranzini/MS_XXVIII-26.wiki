@@ -8,20 +8,20 @@ Below is a list of portals and catalogues thus far consulted.
 * [Biblioteca Medicea Laurenziana](http://teca.bmlonline.it/TecaRicerca/index_ENG.html)
 * [Bibliothèque nationale de France](http://archivesetmanuscrits.bnf.fr/) (BnF)
 * [British Library: Digitised Manuscripts](http://www.bl.uk/manuscripts/About.aspx)
-* [CICweb.be](ttp://www.cicweb.be/fr/index.php")
-* [Codices Electronici Ecclesiae Coloniensis] (CEEC)
-* [e-codices]
-* [e-rara]
-* [Europeana Regia]
-* [Halm, K., Laubmann, G. von, Meyer, W. (1894) _Catalogus Codicum Latinorum Bibliothecae Regiae Monacensis_.]
-* [Lawrence J. Schoenberg Manuscripts]
-* [Manoscritti Datati d'Italia] (MDI)
-* [Medieval Illuminated Manuscripts KB]
-* [Monastic Manuscript Project]
-* [Münchener DigitalisierungsZentrum] (MDZ)
-* [Trismegistos: Texts]
-* [University of Pennsylvania Books & Manuscripts]
-* [Wolfenbüttel Herzog-August-Bibliothek]
+* [CICweb.be](http://www.cicweb.be/fr/index.php)
+* [Codices Electronici Ecclesiae Coloniensis]() (CEEC)
+* [e-codices]()
+* [e-rara]()
+* [Europeana Regia]()
+* [Halm, K., Laubmann, G. von, Meyer, W. (1894) _Catalogus Codicum Latinorum Bibliothecae Regiae Monacensis_.]()
+* [Lawrence J. Schoenberg Manuscripts]()
+* [Manoscritti Datati d'Italia]() (MDI)
+* [Medieval Illuminated Manuscripts KB]()
+* [Monastic Manuscript Project]()
+* [Münchener DigitalisierungsZentrum](http://www.digitale-sammlungen.de/) (MDZ)
+* [Trismegistos: Texts](http://www.trismegistos.org/index2.php)
+* [University of Pennsylvania Books & Manuscripts](http://openn.library.upenn.edu/html/0002.html)
+* [Wolfenbüttel Herzog-August-Bibliothek](http://www.hab.de/en/home/library/collections/manuscripts.html)
 
 ## Print
 
