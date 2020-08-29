@@ -1,8 +1,6 @@
-# UNDER CONSTRUCTION
-
 ## Welcome!
 
-Here you'll find materials relating to my doctoral project (2011-2018) "Towards..." LINK TO THESIS. While I don’t have permission to publish the images of the manuscript online, my semi-diplomatic transcription is available to download and reuse from this GitHub repository.
+Here you'll find materials relating to my doctoral project (2011-2018) "**Towards a first digital edition of the oldest surviving manuscript of St Augustine's _De civitate Dei_**". While I don’t have permission to publish the images of the manuscript online, my semi-diplomatic transcription is available to download and reuse from this GitHub repository.
  
 The manuscript is housed at the Biblioteca Capitolare in Verona, Italy, where it is catalogued as MS XXVIII (26). It is the oldest surviving manuscript of St. Augustine’s _De civitate Dei contra Paganos_. Augustine wrote _De civitate Dei_ in 22 books but MS XXVIII(26) preserves only books 11-16.
 
