@@ -31,11 +31,11 @@ Below is a list of portals and catalogues thus far consulted.
 
 ## Incunabula and early editions of _De civitate Dei_
 
-1467. Konrad Sweynheym and Arnold Pannartz (Subiaco). [EDITIO PRINCEPS]
-1468. Johann Mentelin (Strasbourg).
-1470. Johann and Wendelin von Speyer (Venezia).
-1473. Schöffer (Mainz).
-1479. Wenssler (Basel).
-1489. Amerbach (Basel).
-1528-1529. Froben (Basel).
-1596. Stoer (Genève).
+* 1467. Konrad Sweynheym and Arnold Pannartz (Subiaco). [EDITIO PRINCEPS]
+* 1468. Johann Mentelin (Strasbourg).
+* 1470. Johann and Wendelin von Speyer (Venezia).
+* 1473. Schöffer (Mainz).
+* 1479. Wenssler (Basel).
+* 1489. Amerbach (Basel).
+* 1528-1529. Froben (Basel).
+* 1596. Stoer (Genève).
