@@ -1,6 +1,6 @@
 ## Criteria
 
-While initially comparing the manuscript to a standard edition, I'm in the process of collecting transcriptions and images of a handful of 5th-8th century witnesses with a view to further enhancing the edition.
+While initially comparing the manuscript to a standard edition of the text, I'm in the process of examining a handful of 5th-8th century witnesses with a view to further enhancing the edition.
 
 The manuscript is encoded in accordance with [EpiDoc](http://sourceforge.net/p/epidoc/wiki/Home/) standards, a subset of the TEI framework.  
 
